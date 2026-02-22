@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        
+        <h1>BookShelfDigital</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Books</a>
+        <label for="cart-toogle" class="cart-button">Cart</label>
+         <input type="checkbox" id="cart-toogle"  hidden>
+        </nav>
+    </header>
+
+   
+
+    <main>
+        <section class="books">
+            <h2>Featured books</h2>
+            <div class="filter-bar">
+                <div class="filter-left">
+                    <label for="">
+                        <select name="" id="">
+                            <option value="">All</option>
+                            <option value="">Self Help</option>
+                            <option value="">Finance</option>
+                        </select>
+                    </label>
+
+                </div>
+
+                 <div class="filter-right">
+                <label for="">
+                    <select name="" id="">
+                        <option value="">Price: High to Low</option>
+                        <option value="">Price: Low to Hight</option>
+
+                        <option value="">Highest rated</option>
+                    </select>
+                </label>
+            </div>
+               
+            </div> 
+               
+
+           
+
+
+            <div class="book-grid">
+                 <div class="book-card">
+                    <a href="#book1" class="book-card"></a>
+                    <img src="images/atomichabbits.jpeg" alt="Atomic Habbits Book Cover"></img>
+                    <h3>Atomic Habbits</h3>
+                    <p class="price">700ksh</p>
+                    <p class="rating">★★★★★</p>
+                    <button>Add to Cart Button</button>
+                </div>
+
+                 <div class="book-card">
+                    <img src="images/image2.png" alt="48 Laws of Power Book Cover"></img>
+                    <h3>48 Laws of Power</h3>
+                    <p class="price">700ksh</p>
+                    <p class="rating">★★★★★</p>
+                    <button>Add to Cart Button</button>
+                </div>
+
+                 <div class="book-card">
+                    <img src="images/image3.jpeg" alt="Laws of Human Nature Book Cover"></img>
+                    <h3>Laws of Human Nature</h3>
+                    <p class="price">700ksh</p>
+                    <p class="rating">★★★★★</p>
+                    <button>Add to Cart Button</button>
+                </div>
+
+                 <div class="book-card">
+                    <img src="images/image4.jpeg" alt="Rich Dad Poor Dad Book Cover"></img>
+                    <h3>Rich Dad Poor Dad</h3>
+                    <p class="price">700ksh</p>
+                    <p class="rating">★★★★★</p>
+                    <button>Add to Cart Button</button>
+                </div>
+
+                 <div class="book-card">
+                    <img src="images/image5.jpeg" alt="Atomic Habbits Book Cover"></img>
+                    <h3>The Power of Now</h3>
+                    <p class="price">700ksh</p>
+                    <p class="rating">★★★★★</p>
+                    <button>Add to Cart Button</button>
+                </div>
+
+                 <div class="book-card">
+                    <img src="images/image6.jpeg" alt="Art of War Book Cover"></img>
+                    <h3>Art of War</h3>
+                    <p class="price">700ksh</p>
+                    <p class="rating">★★★★★</p>
+                    <button>Add to Cart Button</button>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <aside class="cart-sidebar">
+        <h2>Your Cart</h2>
+        <p>No item yet.</p>
+        <button class="close-cart">
+        <label for="cart-toogle">Close.</label>
+        </button>
+    </aside>
+
+    <div id="book1" class="modal">
+        <div class="modalcontent">
+            <a href="#" class="close-modal">&times;</a>
+            <img src="images/atomichabbits.jpeg" alt="Atomic Habbits Cover">
+            <h2>Atomic Habbits</h2>
+            <p>700ksh</p>
+            <p>
+                A practical guide to building good habits and breaking bad ones.
+      Learn how small changes lead to remarkable results.
+            </p>
+            <button>Add to Cart</button>
+
+        </div>
+    </div>
+    
+</body>
+</html>
